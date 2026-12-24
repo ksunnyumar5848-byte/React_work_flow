@@ -13,7 +13,7 @@ const UseEffect_hooks = () => {
 
     setitem(data)
    })
-   })
+   },[])
   return (
   <> 
 
