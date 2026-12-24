@@ -10,7 +10,11 @@ let labelArrtributes=useRef("rebal kit")
       const data=new FormData(e.target)
       console.log(Object.fromEntries(data))
       console.log(labelArrtributes.current)
+     console.log(name.current)
   }
+
+  let name=useRef("sanjay")
+
 
   return (
     <>
@@ -18,7 +22,7 @@ let labelArrtributes=useRef("rebal kit")
             <h1>Ragistraction Form </h1>
              <form action="" onSubmit={Signup}>
                 <label ref={labelArrtributes} htmlFor="">Name : </label>
-                <input type="text" name="name" />
+                <input ref={name} type="text" name="name" />
                 <br />
 
                  <label htmlFor="">Password : </label>
